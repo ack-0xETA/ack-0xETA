@@ -2,10 +2,12 @@
 
 ```text
 $ whoami
-> ack//0xETA | reporting on the clock, blue-team training after dark
+> ack//0xETA | reporting on the clock,
+> blue-team training after dark
 
 $ cat /etc/focus
-> Linux systems, hardware tinkering, privacy-first setups & defensive security
+> Linux systems, hardware tinkering,
+> privacy-first setups & defensive security
 ```
 
 ### Core Stack & Hardware
@@ -17,9 +19,9 @@ $ cat /etc/focus
 
 ### Blue-Team & Privacy
 ![Wireshark](https://img.shields.io/badge/Wireshark-0284C7?style=flat-square&logo=wireshark&logoColor=white)
-![NextDNS](https://img.shields.io/badge/NextDNS-0EA5E9?style=flat-square&logo=nextdns&logoColor=07163B)
+![NextDNS](https://img.shields.io/badge/NextDNS-0EA5E9?style=flat-square&logo=nextdns&logoColor=white)
 ![Bitwarden](https://img.shields.io/badge/Bitwarden-10327D?style=flat-square&logo=bitwarden&logoColor=white)
-![GrapheneOS](https://img.shields.io/badge/GrapheneOS-0F766E?style=flat-square&logo=android&logoColor=white)
+![GrapheneOS](https://img.shields.io/badge/GrapheneOS-0A2463?style=flat-square&logo=android&logoColor=white)
 
 ### Focus Areas
 * **Homelab & Hardware** — embedded tinkering, Linux builds, and local web tools
