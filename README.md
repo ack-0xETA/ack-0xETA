@@ -17,17 +17,17 @@ $ cat /etc/focus
 ```
 
 ### Core Stack & Hardware
-![Python](https://img.shields.io/badge/Python-00338D?style=flat-square&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-0F766E?style=flat-square&logo=linux&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-0B5E57?style=flat-square&logo=raspberrypi&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-0F766E?style=flat-square&logo=arduino&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00338D?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0A2463?style=flat-square&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-10327D?style=flat-square&logo=linux&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-1D4ED8?style=flat-square&logo=raspberrypi&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-0284C7?style=flat-square&logo=arduino&logoColor=white)
+![C++](https://img.shields.io/badge/C++-0A2463?style=flat-square&logo=cplusplus&logoColor=white)
 
 ### Blue-Team & Privacy
-![Wireshark](https://img.shields.io/badge/Wireshark-00338D?style=flat-square&logo=wireshark&logoColor=white)
-![NextDNS](https://img.shields.io/badge/NextDNS-0F766E?style=flat-square&logo=nextdns&logoColor=white)
-![Bitwarden](https://img.shields.io/badge/Bitwarden-00338D?style=flat-square&logo=bitwarden&logoColor=white)
-![GrapheneOS](https://img.shields.io/badge/GrapheneOS-333333?style=flat-square&logo=android&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-0284C7?style=flat-square&logo=wireshark&logoColor=white)
+![NextDNS](https://img.shields.io/badge/NextDNS-0EA5E9?style=flat-square&logo=nextdns&logoColor=07163B)
+![Bitwarden](https://img.shields.io/badge/Bitwarden-10327D?style=flat-square&logo=bitwarden&logoColor=white)
+![GrapheneOS](https://img.shields.io/badge/GrapheneOS-0F766E?style=flat-square&logo=android&logoColor=white)
 
 ### Focus Areas
 * **Homelab & Hardware** — embedded tinkering, Linux builds, and local web tools
